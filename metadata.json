@@ -1,0 +1,6 @@
+{
+  "name": "PPDB Online SMK Komputama Pesahangan 2027/2028",
+  "description": "Sistem Penerimaan Peserta Didik Baru (PPDB) online SMK Komputama Pesahangan Tahun Ajaran 2027/2028 dengan sistem token guru unik, upload dokumen aman, dashboard admin & guru, serta integrasi Google Spreadsheet & Drive via Apps Script.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

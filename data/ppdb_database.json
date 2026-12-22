@@ -1,0 +1,64 @@
+{
+  "sequence": 0,
+  "guru": [],
+  "pendaftaran": [],
+  "dokumen": [],
+  "akun": [
+    {
+      "id_akun": "AKUN-ADM-001",
+      "id_pengguna": "ADM-001",
+      "nama": "Administrator PPDB",
+      "email": "taryoko98@gmail.com",
+      "password_hash": "4f8a38e45f232c52f7399d8cb2f33843:0aaec64fc8bc4d4eaeb7a01765ecd7eae7a982111334afab83e49953ff1962e32ffb3a53eb6dda0979767569f88512c58889d704deee53817ef17ee48405675f",
+      "role": "ADMIN",
+      "status": "Aktif"
+    }
+  ],
+  "jurusan": [
+    {
+      "id_jurusan": "JUR-001",
+      "kode_jurusan": "TJKT",
+      "nama_jurusan": "Teknik Jaringan Komputer dan Telekomunikasi",
+      "deskripsi": "Instalasi jaringan LAN/WAN, administrasi server, fiber optik, dan keamanan jaringan.",
+      "status": "Aktif"
+    },
+    {
+      "id_jurusan": "JUR-002",
+      "kode_jurusan": "TO",
+      "nama_jurusan": "Teknik Otomotif",
+      "deskripsi": "Perawatan, perbaikan, diagnosa mesin, kelistrikan, dan sasis kendaraan bermotor.",
+      "status": "Aktif"
+    }
+  ],
+  "pengaturan": {
+    "nama_sekolah": "SMK Komputama Pesahangan",
+    "tahun_ajaran": "2027/2028",
+    "status_ppdb": "Dibuka",
+    "token_wajib": true,
+    "batas_pendaftaran": "2027-07-15",
+    "alamat_sekolah": "Jl. Raya Pesahangan, Kec. Cimanggu, Kab. Cilacap, Jawa Tengah",
+    "telepon_sekolah": "(0280) 621-2027",
+    "email_sekolah": "ppdb@smkkomputamapesahangan.sch.id",
+    "whatsapp_panitia": "6281200002027"
+  },
+  "log_aktivitas": [
+    {
+      "id_log": "LOG-565F2A51",
+      "tanggal": "2026-12-22T05:40:48.958Z",
+      "id_pengguna": "ADM-001",
+      "nama_pengguna": "Administrator PPDB",
+      "role": "ADMIN",
+      "aktivitas": "Login",
+      "keterangan": "Login berhasil sebagai ADMIN."
+    },
+    {
+      "id_log": "LOG-1794C0C3",
+      "tanggal": "2026-12-22T05:40:19.726Z",
+      "id_pengguna": "ADM-001",
+      "nama_pengguna": "Administrator PPDB",
+      "role": "ADMIN",
+      "aktivitas": "Pembuatan Akun Admin",
+      "keterangan": "Akun administrator utama (taryoko98@gmail.com) aktif."
+    }
+  ]
+}
